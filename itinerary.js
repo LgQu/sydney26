@@ -1,0 +1,842 @@
+window.ITINERARY = [
+  {
+    "date": "12/04",
+    "week": "周五",
+    "title": "抵达悉尼，先好好休息",
+    "route": "05:30 新加坡送机 → SIN T1 → SYD T1 → Four Points Sydney Central Park",
+    "drive": "接送约 25–60 分钟",
+    "km": "不计入自驾",
+    "stay": "Four Points by Sheraton Sydney, Central Park · 已订",
+    "theme": "city",
+    "stops": [
+      {
+        "time": "05:30 · 新加坡时间",
+        "name": "已订送机 · 前往樟宜 T1",
+        "en": "Singapore Changi Airport Terminal 1",
+        "stay": "Trip.com Transfers - Budget",
+        "intro": "供应商已接单，05:30 接车。上车点仅显示 120375，缺少街道、楼栋及具体接车位置，需提前补齐。司机信息预计于 12/4 03:30 前更新，免费等候 15 分钟。",
+        "parking": "目的地 SIN T1。这里只显示机场地图，不把邮编当作已确认的上车地址。",
+        "tips": "05:30 距 07:55 起飞仅 2 小时 25 分钟，还要扣除车程。Scoot 建议至少提前 2 小时到机场；确认车程是否能在 05:55 前到达，必要时与服务商协商提前接车。旧行程单建议提前 3 小时，现有接车时间不能满足。",
+        "tag": "已订送机",
+        "url": "https://www.flyscoot.com/en/manage/get-ready-to-fly/check-in-guide"
+      },
+      {
+        "time": "07:55 → 18:50",
+        "name": "新加坡飞悉尼",
+        "en": "Sydney Airport International Terminal 1",
+        "stay": "TR042 · Scoot",
+        "intro": "07:55 从新加坡樟宜 T1 出发，18:50 抵达悉尼国际 T1。两端均为当地时间，悉尼快 3 小时。航班时间来自你的行程单。",
+        "parking": "不在抵达夜取车；机场乘出租车／网约车到酒店。",
+        "tips": "预留入境、提取行李和机场出发时间；约 20:30–21:30 入住仅为估计。",
+        "tag": "已确定",
+        "url": ""
+      },
+      {
+        "time": "20:30 后",
+        "name": "Four Points by Sheraton Sydney, Central Park",
+        "en": "Four Points by Sheraton Sydney, Central Park",
+        "stay": "12/4 → 12/5 · 入住 15:00 起／退房 11:00 前",
+        "intro": "已确认住宿。88 Broadway；酒店入口 4 Central Park Avenue。房型：1 King Bed, Guest Room；含 2 人早餐。",
+        "parking": "抵达夜尚未取车；不需要停车套餐。",
+        "tips": "电话 +61-2-82888888。入住时间是最早可办理时间，退房时间是最晚截止；取消与押金条款需查看详细订单。订单保留至 12/5 06:00，但同时有午夜前入住提示；若航班延误导致午夜后到店，提前致电确认。",
+        "tag": "已订住宿",
+        "url": "https://www.marriott.com/en-us/hotels/sydcf-four-points-sydney-central-park/overview/"
+      }
+    ],
+    "legs": [],
+    "food": "抵达后在 Chippendale／Central Park 或酒店简单吃饭，晚到先休息。",
+    "fuel": "买饮用水、早餐、防晒和车载充电线。",
+    "cut": "全部夜景活动均可删掉。",
+    "weather": "航班晚点则直接入住；通知酒店预计抵达时间。",
+    "booking": "新加坡送机与首晚住宿均已确认；补齐接车位置、核对到机场时间，并确认悉尼落地后的出租车／网约车安排。",
+    "photo": "sydney"
+  },
+  {
+    "date": "12/05",
+    "week": "周六",
+    "title": "蓝山：三姐妹峰与山谷缆车",
+    "route": "Four Points Sydney Central Park → Echo Point → Scenic World → Hotel Blue & Cottages",
+    "drive": "约 2.5–3.5 小时",
+    "km": "约 130–160 km",
+    "stay": "Hotel Blue & Cottages, Katoomba · 已订",
+    "theme": "mountain",
+    "stops": [
+      {
+        "time": "08:00–09:00",
+        "name": "取车与检查",
+        "en": "Sydney CBD car rental",
+        "stay": "约 45–60 分钟",
+        "intro": "早餐后在 Four Points 退房（最晚 11:00），按门店营业时间取自动挡租车。目标 09:00 前离店，拍车况、油量并设置导航。",
+        "parking": "租车公司、市区门店地址尚未确定；这里的地图是搜索入口。",
+        "tips": "目标 09:00 前离店。若只能 10:00 取车，将景点顺延并取消 Leura。",
+        "tag": "需预订",
+        "url": ""
+      },
+      {
+        "time": "11:00–12:00",
+        "name": "三姐妹峰 · 回声角",
+        "en": "Echo Point Lookout Katoomba",
+        "stay": "约 1 小时",
+        "intro": "蓝山最具代表性的视角：三姐妹峰、砂岩悬崖与 Jamison Valley。走观景台及附近短步道，不下谷底长线。",
+        "parking": "导航 Echo Point 周边正规收费车位，预留找车位时间。",
+        "tips": "先看能见度；步道开放状态以 NSW Parks 为准。",
+        "tag": "必看",
+        "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/katoomba-area",
+        "photos": [
+          "blue",
+          "blue2",
+          "blue3"
+        ],
+        "parkingKeys": [
+          "echo"
+        ]
+      },
+      {
+        "time": "13:00–16:00",
+        "name": "Scenic World 景观铁路与缆车",
+        "en": "Scenic World Katoomba",
+        "stay": "约 2–3 小时",
+        "intro": "乘景观铁路、空中缆车并走雨林栈道，轻松体验山谷的高度变化。午餐安排在入园前。",
+        "parking": "使用 Scenic World 停车场；以现场指示为准。",
+        "tips": "提前选入场时段；遇大雾或运营调整，避免为了票赶路。",
+        "tag": "建议预约",
+        "url": "https://www.scenicworld.com.au/helpful-information",
+        "photos": [
+          "scenic",
+          "scenic2",
+          "scenic3"
+        ],
+        "parkingKeys": [
+          "scenic"
+        ]
+      },
+      {
+        "time": "16:30–17:30",
+        "name": "Leura 小镇／酒店休息",
+        "en": "Leura Mall NSW",
+        "stay": "约 30–60 分钟",
+        "intro": "咖啡、小镇街景和简单购物；若第一天驾驶疲劳，直接入住。",
+        "parking": "小镇街边限时停车，酒店停车另行确认。",
+        "tips": "当天不再加 Wentworth Falls 长徒步。",
+        "tag": "可删减",
+        "url": "",
+        "photos": [
+          "leura",
+          "leura2"
+        ],
+        "parkingKeys": [
+          "leura"
+        ]
+      },
+      {
+        "time": "17:30 后",
+        "name": "Hotel Blue & Cottages, Katoomba",
+        "en": "Hotel Blue & Cottages, Katoomba",
+        "stay": "12/5 → 12/6 · 入住 14:00 起／退房 10:00 前",
+        "intro": "已确认住宿。Corner of Merriwa and Lurline Streets, 88 Lurline St, Katoomba, NSW。房型：Triple Room · 1 张特大床＋1 张单人床；含 2 人早餐。",
+        "parking": "停车入口、是否免费及车位供应需向酒店核对；订单摘要未列停车条款。",
+        "tips": "电话 +61-2-47826922。入住时间是最早可办理时间，退房时间是最晚截止；取消与押金条款需查看详细订单。",
+        "tag": "已订住宿",
+        "url": "",
+        "parkingKeys": [
+          "blue"
+        ]
+      }
+    ],
+    "legs": [
+      "悉尼市区 → Echo Point：约 2–2.5 小时",
+      "Echo Point → Scenic World：约 10 分钟",
+      "Scenic World → Leura（可选）→ Hotel Blue：约 15–30 分钟"
+    ],
+    "food": "早餐 Four Points（订单含 2 人）；午餐 Katoomba；晚餐 Hotel Blue 附近。早取车前先确认早餐供应时间。",
+    "fuel": "出发前满油；Katoomba 买次日水和零食。",
+    "cut": "Leura 最先删；Scenic World 因天气无法体验时，不强行补长徒步。",
+    "weather": "大雾先看预报与现场能见度；保留小镇和酒店休息，户外以官方开放情况为准。",
+    "booking": "Hotel Blue & Cottages 已确认，14:00 起入住；提前落实租车门店及 Scenic World 入场时段。",
+    "photo": "blue"
+  },
+  {
+    "date": "12/06",
+    "week": "周日",
+    "title": "从蓝山到首都，湖畔慢下来",
+    "route": "Hotel Blue & Cottages → Goulburn → Hotel Kurrajong Canberra → 湖畔／Mount Ainslie",
+    "drive": "约 4–5 小时",
+    "km": "约 350–390 km",
+    "stay": "Hotel Kurrajong Canberra · 已订",
+    "theme": "capital",
+    "stops": [
+      {
+        "time": "08:30–13:30",
+        "name": "前往堪培拉，途中休息",
+        "en": "Goulburn NSW",
+        "stay": "路上含两次休息与午餐",
+        "intro": "在 Hotel Blue 早餐后退房，08:30 出发，经主干道连接 Hume Highway，再转 Federal Highway。Goulburn 附近午餐。",
+        "parking": "在正规服务区或镇内车位休息；不要在高速路肩停车。",
+        "tips": "这是驾驶最长的一天。导航优先正常铺装干道，避免为了省几分钟走偏僻捷径。",
+        "tag": "转场",
+        "url": "",
+        "parkingKeys": [
+          "goulburn"
+        ]
+      },
+      {
+        "time": "14:30–15:45",
+        "name": "伯利格里芬湖",
+        "en": "Lake Burley Griffin Commonwealth Place",
+        "stay": "约 1 小时",
+        "intro": "若 14:00 前抵达 Kurrajong，先询问寄存行李，不能默认可提前入住。随后到湖畔短走。",
+        "parking": "选择 Commonwealth Place 附近停车，按工作日／周末标识缴费。",
+        "tips": "如果抵达已晚，湖畔与观景台二选一。",
+        "tag": "必看",
+        "url": "https://visitcanberra.com.au/",
+        "photos": [
+          "lake",
+          "lake2",
+          "lake3"
+        ],
+        "parkingKeys": [
+          "lake"
+        ],
+        "photoNote": "照片展示 Lake Burley Griffin 湖区不同位置；实际按 Commonwealth Place 附近短线步行，不必逐一前往照片取景点。"
+      },
+      {
+        "time": "16:00–16:45",
+        "name": "安斯利山观景台",
+        "en": "Mount Ainslie Lookout",
+        "stay": "约 30–45 分钟",
+        "intro": "开车上观景台，俯瞰战争纪念馆、湖泊与国会大厦组成的城市轴线。",
+        "parking": "观景台停车场；车位紧张时缩短停留，不路边随停。",
+        "tips": "以当天道路开放和能见度为准。",
+        "tag": "可删减",
+        "url": "",
+        "photos": [
+          "ainslie",
+          "ainslie2"
+        ],
+        "parkingKeys": [
+          "ainslie"
+        ]
+      },
+      {
+        "time": "14:00 起可入住 · 17:00 后返回",
+        "name": "Hotel Kurrajong Canberra",
+        "en": "Hotel Kurrajong Canberra",
+        "stay": "12/6 → 12/7 · 入住 14:00 起／退房 11:00 前",
+        "intro": "已确认住宿。8 National Circuit, Barton ACT 2600。房型：Heritage Room · 床型视供应；含 2 人早餐。",
+        "parking": "官网现行 A$18／天，车位有限；费用是否包含在你的房价中需核对。",
+        "tips": "电话 +61-2-62344444。入住时间是最早可办理时间，退房时间是最晚截止；取消与押金条款需查看详细订单。",
+        "tag": "已订住宿",
+        "url": "https://hotelkurrajong.com.au/facilities/",
+        "parkingKeys": [
+          "kurrajong"
+        ]
+      }
+    ],
+    "legs": [
+      "Katoomba → Goulburn：约 2.75–3.25 小时",
+      "Goulburn → Canberra：约 1 小时",
+      "Kurrajong／湖畔／Mount Ainslie：约 25–40 分钟"
+    ],
+    "food": "早餐 Hotel Blue（含 2 人）；Goulburn 午餐；晚餐 Barton／Kingston 或 Kurrajong。",
+    "fuel": "Goulburn 或 Canberra 补油；不要靠山路小油站作为唯一补给。",
+    "cut": "若当天导航累计接近 5 小时，删除 Mount Ainslie，直接入住。",
+    "weather": "雨天用 National Museum of Australia 替换湖畔（须核对当天开放），不要额外叠加景点。",
+    "booking": "Hotel Blue 最晚 10:00 退房，建议 08:30 出发；Kurrajong 14:00 起入住，酒店已确认。",
+    "photo": "lake"
+  },
+  {
+    "date": "12/07",
+    "week": "周一",
+    "title": "国会大厦，再驶向白沙海湾",
+    "route": "Hotel Kurrajong Canberra → Bungendore → Tarago → Nerriga → Nowra",
+    "drive": "约 2.75–3.5 小时",
+    "km": "约 200–240 km",
+    "stay": "Nightcap at Archer Hotel · 已订",
+    "theme": "capital",
+    "stops": [
+      {
+        "time": "09:00–11:00",
+        "name": "澳大利亚国会大厦",
+        "en": "Australian Parliament House Canberra",
+        "stay": "约 1.5–2 小时",
+        "intro": "酒店早餐后先办理退房（最晚 11:00），再去国会参观；不要参观结束后又赶回退房。导览以预约时段为准。",
+        "parking": "导航 Parliament House 地下游客停车区，核对当日收费和入口。",
+        "tips": "预留安检时间，随身包尽量轻便。参观安排可能因议会活动调整。",
+        "tag": "建议预约",
+        "url": "https://www.aph.gov.au/Visit_Parliament",
+        "photos": [
+          "parliament",
+          "parliament2",
+          "parliament3"
+        ],
+        "parkingKeys": [
+          "parliament"
+        ]
+      },
+      {
+        "time": "11:00–12:00",
+        "name": "午餐与出发准备",
+        "en": "Bungendore NSW",
+        "stay": "午餐／补给约 45 分钟",
+        "intro": "可在堪培拉吃完再走，或到 Bungendore 简单午餐。午前完成加油。",
+        "parking": "镇内正规车位。",
+        "tips": "不安排长时间餐厅午餐，12:00 左右进入转场。",
+        "tag": "补给",
+        "url": "",
+        "parkingKeys": [
+          "bungendore"
+        ]
+      },
+      {
+        "time": "12:00–15:30",
+        "name": "前往 Nowra 酒店",
+        "en": "Nightcap at Archer Hotel Nowra",
+        "stay": "约 2.5–3 小时驾驶＋休息",
+        "intro": "经 Bungendore、Tarago、Nerriga 方向前往 Nowra。先到酒店入住，不需要继续赶到 Huskisson。",
+        "parking": "在有设施的镇区休息，停车后再查看导航。",
+        "tips": "路线是规划建议，不是实时路况。不要接受未铺装捷径；遇封路按 Live Traffic 绕行，必要时缩减下午。",
+        "tag": "转场",
+        "url": "",
+        "parkingKeys": [
+          "archer"
+        ]
+      },
+      {
+        "time": "16:00 后",
+        "name": "Nowra 休息与补给",
+        "en": "Nowra NSW",
+        "stay": "约 1 小时",
+        "intro": "入住后到附近超市购买次日野餐、水和早餐。今天不额外往返 Huskisson，海湾留给 8 日。",
+        "parking": "酒店停车后按距离步行或短程开车补给。",
+        "tips": "保留体力；若国会参观延长，只需按酒店规定办理入住。",
+        "tag": "轻松",
+        "url": "",
+        "parkingKeys": [
+          "nowra"
+        ]
+      },
+      {
+        "time": "晚上",
+        "name": "Nightcap at Archer Hotel",
+        "en": "Nightcap at Archer Hotel",
+        "stay": "12/7 → 12/9 · 入住 14:00 起／退房 10:00 前",
+        "intro": "已确认住宿。Princes Highway & Kalandar Street, Nowra NSW 2541。房型：King Studio - Accessible · 1 张特大床；含 2 人早餐。",
+        "parking": "品牌官网列免费公共停车；具体车位与入场方式向酒店确认。",
+        "tips": "电话 +61-2-44215222。入住时间是最早可办理时间，退房时间是最晚截止；取消与押金条款需查看详细订单。",
+        "tag": "已订住宿",
+        "url": "https://www.visitnsw.com/destinations/south-coast/jervis-bay-and-shoalhaven/nowra/accommodation/nightcap-archer-hotel",
+        "parkingKeys": [
+          "archer"
+        ]
+      }
+    ],
+    "legs": [
+      "Kurrajong → Parliament House：约 5–10 分钟",
+      "Canberra → Nowra：约 2.5–3 小时",
+      "Nowra 酒店与超市：约 10–20 分钟"
+    ],
+    "food": "早餐 Kurrajong（含 2 人）；午餐堪培拉／Bungendore；晚餐 Nowra 或酒店。",
+    "fuel": "堪培拉补油；到 Nowra 买次日野餐和水。",
+    "cut": "取消当天额外的 Huskisson 往返，保留入住和休息。",
+    "weather": "大雨或道路封闭时先确认替代路线，再决定出发；不坚持穿越受影响路段。",
+    "booking": "酒店已确认：Kurrajong 11:00 前退房，Archer 14:00 起入住；核对国会导览与 Booderee 入园证。",
+    "photo": "parliament"
+  },
+  {
+    "date": "12/08",
+    "week": "周二",
+    "title": "杰维斯湾：把一天留给海",
+    "route": "Nightcap at Archer Hotel Nowra → Hyams Beach → Booderee → Nowra",
+    "drive": "约 2–2.75 小时",
+    "km": "约 120–155 km",
+    "stay": "Nightcap at Archer Hotel · 第 2 晚",
+    "theme": "coast",
+    "stops": [
+      {
+        "time": "08:00 出发 · 09:00–10:15 游览",
+        "name": "海姆斯白沙滩",
+        "en": "Hyams Beach NSW",
+        "stay": "约 1–1.25 小时",
+        "intro": "以细白沙、清澈海水和海湾景色为主，早到停车更从容。拍照散步即可，不把下水当作必做。",
+        "parking": "合法街边车位；尊重住户入口，满位则改去其他开放海滩。",
+        "tips": "帽子、防晒、水必带；游泳只在适宜海况与自身能力范围内进行。",
+        "tag": "必看",
+        "url": "https://www.visitnsw.com/destinations/south-coast/jervis-bay-and-shoalhaven/jervis-bay",
+        "photos": [
+          "hyams",
+          "hyams2",
+          "hyams3"
+        ],
+        "parkingKeys": [
+          "hyams",
+          "greenfield"
+        ]
+      },
+      {
+        "time": "10:45–12:30",
+        "name": "Booderee · Green Patch",
+        "en": "Green Patch Booderee National Park",
+        "stay": "约 1.5 小时",
+        "intro": "海湾、林地和沙滩组合，适合慢慢走和野餐。入园前核对通行证与当天开放区域。",
+        "parking": "使用 Green Patch 指定停车区；野餐区按现场规则使用。",
+        "tips": "带走垃圾，不投喂动物。",
+        "tag": "入园票",
+        "url": "https://booderee.gov.au/things-do/itineraries/full-day-itinerary/",
+        "photos": [
+          "greenpatch"
+        ],
+        "parkingKeys": [
+          "greenpatch"
+        ]
+      },
+      {
+        "time": "13:00–14:30",
+        "name": "Murrays Beach",
+        "en": "Murrays Beach Booderee National Park",
+        "stay": "约 1–1.5 小时",
+        "intro": "从停车处步行到沙滩，选喜欢的位置停留；不用为了打卡把每个岬角都走完。",
+        "parking": "停车场后仍需步行；若区域关闭，改为 Green Patch 多停留。",
+        "tips": "午后风大或日晒强则提早回酒店。",
+        "tag": "可删减",
+        "url": "https://booderee.gov.au/",
+        "photos": [
+          "murrays",
+          "murrays2",
+          "murrays3"
+        ],
+        "parkingKeys": [
+          "murrays"
+        ],
+        "photoNote": "岩池与野生袋鼠照片用于了解环境；野生动物出现不保证，请保持距离。"
+      },
+      {
+        "time": "15:00–16:00 返回",
+        "name": "返回 Nowra 酒店",
+        "en": "Nightcap at Archer Hotel Nowra",
+        "stay": "自由安排",
+        "intro": "回到已订的 Nightcap at Archer Hotel，连住第二晚。傍晚在 Nowra 吃饭或补给。",
+        "parking": "品牌官网列免费公共停车；具体车位与入场方式向酒店确认。",
+        "tips": "Murrays 至 Nowra 预留约 50–65 分钟，不按原 Huskisson 的短距离计算。",
+        "tag": "自由",
+        "url": "",
+        "parkingKeys": [
+          "archer"
+        ]
+      }
+    ],
+    "legs": [
+      "Nowra → Hyams Beach：约 35–50 分钟",
+      "Hyams → Green Patch：约 20–25 分钟",
+      "Green Patch → Murrays：约 15 分钟",
+      "Murrays → Nowra：约 50–65 分钟"
+    ],
+    "food": "早餐 Nightcap at Archer（含 2 人）；午餐自备野餐；晚餐回 Nowra。",
+    "fuel": "Nowra 加油和超市补给，避免到国家公园后再找商店。",
+    "cut": "Murrays 最先删；不要额外加 Cape St George Lighthouse 偏远支线。",
+    "weather": "海况不好就不下水；大风暴雨缩短户外，留镇上休息。国家公园闭园则遵守公告。",
+    "booking": "提前核对 Booderee 通行证；NSW Parks 年票不涵盖 Booderee。",
+    "photo": "hyams"
+  },
+  {
+    "date": "12/09",
+    "week": "周三",
+    "title": "海岸公路归来，晚上准备 poster",
+    "route": "Nightcap at Archer Hotel Nowra → Kiama → Sea Cliff Bridge → Sydney Boulevard",
+    "drive": "约 3.5–4.5 小时",
+    "km": "约 190–230 km",
+    "stay": "The Sydney Boulevard Hotel by Accor · 已订",
+    "theme": "coast",
+    "stops": [
+      {
+        "time": "08:00–10:15",
+        "name": "出发与 Kiama 喷水洞",
+        "en": "Kiama Blowhole",
+        "stay": "含行驶；游览 45 分钟",
+        "intro": "酒店早餐后退房，建议 08:00 出发；Archer 最晚 10:00 退房。北上 Kiama 停留约 45 分钟，喷水效果由海况决定。",
+        "parking": "使用 Blowhole Point 指定停车区，步行看喷水洞。",
+        "tips": "如果没有喷水，也不久等，继续海岸路线。",
+        "tag": "必看",
+        "url": "",
+        "photos": [
+          "kiama",
+          "kiama2",
+          "kiama3"
+        ],
+        "parkingKeys": [
+          "kiama"
+        ]
+      },
+      {
+        "time": "11:15–12:15",
+        "name": "Wollongong 午餐",
+        "en": "Wollongong Harbour",
+        "stay": "约 1 小时",
+        "intro": "港湾附近午餐并休息，不额外加远离路线的景点。",
+        "parking": "选择正规停车场，注意午间收费和限时。",
+        "tips": "若整体晚了一小时，午餐改为简餐。",
+        "tag": "补给",
+        "url": "",
+        "photos": [
+          "wollongong"
+        ],
+        "parkingKeys": [
+          "wollongong"
+        ]
+      },
+      {
+        "time": "13:00–13:45",
+        "name": "海崖大桥",
+        "en": "Sea Cliff Bridge NSW",
+        "stay": "约 30–45 分钟",
+        "intro": "沿桥边人行道走一小段，看桥身贴着悬崖延伸入海。停留后原路回到车旁。",
+        "parking": "提前在地图选桥南端／Clifton 附近合法停车点，禁止在桥面停车。",
+        "tips": "只走正式人行道，不进入非官方观景小径。",
+        "tag": "必看",
+        "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/grand-pacific-drive-sydney-to-wollongong-and-beyond",
+        "photos": [
+          "bridge",
+          "bridge2",
+          "bridge3"
+        ],
+        "parkingKeys": [
+          "clifton"
+        ]
+      },
+      {
+        "time": "14:00–14:20",
+        "name": "Bald Hill 观景台",
+        "en": "Bald Hill Lookout Stanwell Tops",
+        "stay": "约 15–20 分钟",
+        "intro": "俯瞰海岸与下方海滩，作为返悉尼前最后一站。",
+        "parking": "使用观景台停车场。",
+        "tips": "时间落后则直接删掉。",
+        "tag": "可删减",
+        "url": "",
+        "photos": [
+          "baldhill"
+        ],
+        "parkingKeys": [
+          "bald"
+        ]
+      },
+      {
+        "time": "16:00–17:00",
+        "name": "The Sydney Boulevard Hotel by Accor",
+        "en": "The Sydney Boulevard Hotel by Accor",
+        "stay": "12/9 → 12/11 · 入住 15:00 起／退房 11:00 前",
+        "intro": "已确认住宿。90 William St, Woolloomooloo, Sydney, NSW；停车入口参考官网为 Robinson Street。房型：Deluxe Room, 1 King Bed (City Side)；含 2 人早餐。",
+        "parking": "官网住客价 A$25／天，可多次进出；需在酒店前台验证并付款，不是直接按车库普通价缴费。",
+        "tips": "电话 +61-2-93837222。入住时间是最早可办理时间，退房时间是最晚截止；取消与押金条款需查看详细订单。",
+        "tag": "已订住宿",
+        "url": "https://sydneyboulevard.com.au/frequently-asked-questions/",
+        "parkingKeys": [
+          "boulevard"
+        ]
+      }
+    ],
+    "legs": [
+      "Nowra → Kiama：约 35–50 分钟",
+      "Kiama → Wollongong：约 35–45 分钟",
+      "Wollongong → Sea Cliff Bridge：约 35–45 分钟",
+      "海崖大桥 → Bald Hill：约 15 分钟",
+      "Bald Hill → Sydney：约 1–1.5 小时"
+    ],
+    "food": "早餐 Archer（含 2 人）；午餐 Wollongong；晚餐 Boulevard 附近，饭后准备 poster。",
+    "fuel": "Nowra／Kiama 沿路补油；回城前保持充足油量。",
+    "cut": "先删 Bald Hill，再压缩 Kiama；14:30 前进入返悉尼路段，目标 17:00 前入住。",
+    "weather": "海岸段遇风雨或封路则走开放主干道直接回悉尼；不能为了景点挤占 poster 准备。",
+    "booking": "Archer 10:00 前退房；Boulevard 15:00 起入住，目标 16:00–17:00 到店；确认 poster 规则。",
+    "photo": "bridge"
+  },
+  {
+    "date": "12/10",
+    "week": "周四",
+    "title": "上午 poster，下午悉尼港",
+    "route": "Sydney Boulevard → ICC → 酒店 → Opera House → Sydney Boulevard",
+    "drive": "市内约 1–1.75 小时",
+    "km": "约 15–25 km",
+    "stay": "The Sydney Boulevard Hotel · 第 2 晚",
+    "theme": "city",
+    "stops": [
+      {
+        "time": "08:00–09:00",
+        "name": "到场准备",
+        "en": "ICC Sydney",
+        "stay": "建议至少提前 1 小时",
+        "intro": "约 08:00–08:15 从 Sydney Boulevard 开车出发，预留市内交通、停车和进馆，目标 09:00 前到 ICC。该酒店在 William Street，不能再按会场旁酒店计算。",
+        "parking": "默认开车至 ICC P1/P2；不提供预约，留出找车位时间。",
+        "tips": "地图预估车程约 15–30 分钟，另留停车与步行；以当天路况为准。",
+        "tag": "会议",
+        "url": "",
+        "photos": [
+          "icc"
+        ],
+        "parkingKeys": [
+          "icc1",
+          "icc2"
+        ]
+      },
+      {
+        "time": "10:00–13:00",
+        "name": "NeurIPS 2026 · Poster",
+        "en": "ICC Sydney",
+        "stay": "固定 3 小时",
+        "intro": "按你提供的时段，10:00–13:00 在会场讲 poster。具体房间、编号、布展与撤展时间以会议个人通知为准。",
+        "parking": "ICC 官方现行停车 4 小时以上至次日 04:00 为 A$50；实际用时可能跨入这一档。",
+        "tips": "这个时段为用户提供，非页面自动从会议系统同步。",
+        "tag": "固定安排",
+        "url": "https://iccsydney.com.au/visitors/getting-here/",
+        "photos": [
+          "icc"
+        ],
+        "parkingKeys": [
+          "icc1",
+          "icc2"
+        ]
+      },
+      {
+        "time": "13:00–14:30",
+        "name": "午餐、放回 poster、取车",
+        "en": "The Sydney Boulevard Hotel",
+        "stay": "约 1–1.5 小时",
+        "intro": "会场附近午餐后，开回 Sydney Boulevard 放下 poster 和材料，再前往港湾。",
+        "parking": "回酒店再入场前按前台要求验证车票，避免按普通车库费率支付。",
+        "tips": "若交流延长至下午，可取消植物园长走，保留歌剧院外观。",
+        "tag": "休息",
+        "url": "",
+        "parkingKeys": [
+          "boulevard"
+        ]
+      },
+      {
+        "time": "15:00–16:15",
+        "name": "悉尼歌剧院与 Circular Quay",
+        "en": "Sydney Opera House",
+        "stay": "约 1–1.25 小时",
+        "intro": "看歌剧院外观、海港大桥和码头，不安排必须赶场的内部导览。",
+        "parking": "导航 Sydney Opera House Car Park；按实际停留时段在线比价，预订价和现场价可能差别很大。",
+        "tips": "停车一次，港湾一带步行串联。",
+        "tag": "必看",
+        "url": "https://www.sydneyoperahouse.com/visit/getting-here/parking",
+        "photos": [
+          "sydney",
+          "sydney2",
+          "sydney3"
+        ],
+        "parkingKeys": [
+          "opera"
+        ],
+        "photoNote": "海港全景与暮色照片取景位置、时段可能不同；当天以歌剧院与 Circular Quay 周边步行为主。"
+      },
+      {
+        "time": "16:15–18:00",
+        "name": "皇家植物园海边步道",
+        "en": "Royal Botanic Garden Sydney",
+        "stay": "约 1–1.5 小时",
+        "intro": "从歌剧院沿水边走一段再回停车场；体力好可到 Mrs Macquarie’s Chair，但要把回程步行算进去。",
+        "parking": "保持车辆停在同一车库；不为每个拍照点重新挪车。",
+        "tips": "不再同时强塞 The Rocks。遇天气不好，改成港湾短走和早晚餐。",
+        "tag": "可删减",
+        "url": "",
+        "photos": [
+          "garden",
+          "garden2"
+        ],
+        "parkingKeys": [
+          "opera"
+        ],
+        "photoNote": "彩虹吸蜜鹦鹉照片拍于植物园，野生鸟类出现不保证。"
+      },
+      {
+        "time": "18:00 后",
+        "name": "晚餐与返回酒店",
+        "en": "The Sydney Boulevard Hotel",
+        "stay": "自由安排",
+        "intro": "返回已订的 Sydney Boulevard。整理行李，11 日上午退房，晚上换住机场酒店。",
+        "parking": "官网住客价 A$25／天，可多次进出；需在酒店前台验证并付款，不是直接按车库普通价缴费。",
+        "tips": "司机不饮酒。",
+        "tag": "住宿",
+        "url": "",
+        "parkingKeys": [
+          "boulevard"
+        ]
+      }
+    ],
+    "legs": [
+      "Sydney Boulevard → ICC：约 15–30 分钟",
+      "ICC → Sydney Boulevard：约 15–30 分钟",
+      "酒店 → 歌剧院车库：约 10–20 分钟",
+      "歌剧院 → 酒店：约 10–20 分钟"
+    ],
+    "food": "早餐 Boulevard（含 2 人），提前核对开餐时间；午餐会场附近，晚餐酒店附近或港湾。",
+    "fuel": "本日无需专门加油，11 日还车前补足合同要求油量。",
+    "cut": "先删 Mrs Macquarie’s Chair 和 The Rocks；poster 时间不可压缩。",
+    "weather": "下雨可只看歌剧院外观，再选附近室内休息；注意车库预订的退出时间。",
+    "booking": "提前确认海报流程；歌剧院车库按实际时段预订。",
+    "photo": "sydney"
+  },
+  {
+    "date": "12/11",
+    "week": "周五",
+    "title": "半天购物，Bondi 海风，傍晚还车",
+    "route": "Sydney Boulevard 退房 → Outlet → 取行李 → Bondi（可删）→ Travelodge 机场酒店 → 还车",
+    "drive": "约 2–3 小时，取决于还车门店",
+    "km": "约 55–85 km",
+    "stay": "Travelodge Hotel Sydney Airport · 已订",
+    "theme": "city",
+    "stops": [
+      {
+        "time": "08:45–10:00",
+        "name": "前往 Outlet",
+        "en": "Birkenhead Point Outlet Centre",
+        "stay": "约 25–45 分钟含停车",
+        "intro": "先在 Sydney Boulevard 办理退房，询问前台寄存行李，再开车去 Outlet。酒店不是续住到 12 日。",
+        "parking": "退房时结清停车，确认中午回来取行李能否短停；不要默认仍享再入场。",
+        "tips": "若市区门店还车较早，购物仍可保留，优先删减海滩。",
+        "tag": "购物",
+        "url": "",
+        "photos": [
+          "outlet"
+        ],
+        "parkingKeys": [
+          "boulevard",
+          "outlet"
+        ]
+      },
+      {
+        "time": "10:00–13:00",
+        "name": "Birkenhead Point 半天购物",
+        "en": "Birkenhead Point Outlet Centre",
+        "stay": "约 3 小时",
+        "intro": "集中逛最想买的品牌，午餐可在商场简单解决。预留约三小时为半天购物窗口。",
+        "parking": "官方当前提供前 3 小时免费停车，计时从车辆入场开始，不从商店开门开始。超过就按实际规则付费。",
+        "tips": "不要为了免费停车仓促赶路；小额停车费已纳入预算。",
+        "tag": "重点",
+        "url": "https://www.birkenheadpoint.com.au/visit/centre-info-and-services",
+        "photos": [
+          "outlet"
+        ],
+        "parkingKeys": [
+          "outlet"
+        ]
+      },
+      {
+        "time": "13:00–14:15",
+        "name": "回原酒店取行李，再去 Bondi",
+        "en": "The Sydney Boulevard Hotel",
+        "stay": "约 1 小时以上含放物品",
+        "intro": "从 Outlet 返回 Sydney Boulevard，取回寄存行李。时间落后就直接去机场酒店；有足够余量才保留 Bondi 短停。",
+        "parking": "只在合法位置装行李，不占禁停区。",
+        "tips": "此时已退房，不能再把购物袋放回客房。购物和行李收入后备箱，不在海边打开整理。",
+        "tag": "转场",
+        "url": "",
+        "parkingKeys": [
+          "boulevard"
+        ]
+      },
+      {
+        "time": "14:15–15:00（可删）",
+        "name": "Bondi 海滩与短线往返",
+        "en": "Bondi Icebergs Sydney",
+        "stay": "约 30–45 分钟",
+        "intro": "仅看 Bondi 海滩／Icebergs 附近，原路回停车处。因为需要换酒店和还车，不再延伸到 Tamarama。",
+        "parking": "Queen Elizabeth Drive／Park Drive 正规收费停车位；按停车标志的限时和票价办理。",
+        "tips": "若 14:30 仍未抵达，取消海滩，优先机场酒店放行李与还车。",
+        "tag": "必看",
+        "url": "https://www.bondipavilion.com.au/visit/plan_your_visit/transport_and_parking",
+        "photos": [
+          "bondi",
+          "bondi2",
+          "bondi3"
+        ],
+        "photoNote": "照片包含 Bondi 海滩与 Icebergs 泳池外观；行程按海边短线散步安排，不含泳池入场。",
+        "parkingKeys": [
+          "bondi",
+          "bondi2"
+        ]
+      },
+      {
+        "time": "15:00–17:30",
+        "name": "机场酒店放行李、加油、还车",
+        "en": "Travelodge Hotel Sydney Airport",
+        "stay": "预留 1.5–2 小时",
+        "intro": "先去 Travelodge Hotel Sydney Airport 办理入住／寄存全部行李，再按合同门店地址补油还车。机场门店与市区门店都未确定，不能默认在机场还。",
+        "parking": "目标 17:00–17:30 完成还车；若仍是市区门店，需额外往返 Mascot，建议删 Bondi。",
+        "tips": "只有合同允许且费用合适时才选择机场还车；市区还车后用出租车回机场酒店，不安排公共交通。",
+        "tag": "需确认",
+        "url": "",
+        "parkingKeys": [
+          "airporthotel"
+        ]
+      },
+      {
+        "time": "18:00 后",
+        "name": "Travelodge Hotel Sydney Airport",
+        "en": "Travelodge Hotel Sydney Airport",
+        "stay": "12/11 → 12/12 · 入住 15:00 起／退房 11:00 前",
+        "intro": "已确认住宿。289 King Street, Mascot NSW 2020。房型：Guest Room · 床型视供应；含 2 人早餐。",
+        "parking": "官网停车 A$30／24 小时。11 日傍晚还车后不必买整晚停车；12 日默认出租车，酒店接驳为可选且须核对订单权益。",
+        "tips": "电话 +61-2-83136000。入住时间是最早可办理时间，退房时间是最晚截止；取消与押金条款需查看详细订单。",
+        "tag": "已订住宿",
+        "url": "https://travelodge.com.au/book-accommodation/sydney/hotel-sydney-airport/parking/",
+        "parkingKeys": [
+          "airporthotel"
+        ]
+      }
+    ],
+    "legs": [
+      "Sydney Boulevard → Birkenhead Point：约 25–45 分钟",
+      "Outlet → 原酒店取行李：约 25–45 分钟",
+      "酒店 → Bondi：约 20–35 分钟",
+      "Bondi → Travelodge Mascot：约 25–45 分钟",
+      "机场酒店 → 还车点：由合同决定；市区还车需再预留 30–60 分钟"
+    ],
+    "food": "早餐 Boulevard（含 2 人）；午餐 Outlet／途中简餐；晚餐 Mascot 或机场酒店。",
+    "fuel": "按合同油量还车，保存油票；核对过路费结算方式及后续管理费。",
+    "cut": "优先删 Bondi，保留半天购物、换酒店和按时还车；若门店 17:00 关闭或位于市区，尽早离开购物中心。",
+    "weather": "雨天改全天购物；不勉强去海边。",
+    "booking": "Boulevard 11:00 前退房；Travelodge 15:00 起入住。确认租车门店与截止时间，并安排次日国际 T1 接送。",
+    "photo": "bondi"
+  },
+  {
+    "date": "12/12",
+    "week": "周六",
+    "title": "回程：留足国际航班时间",
+    "route": "Travelodge Hotel Sydney Airport → SYD 国际 T1 → SIN T1",
+    "drive": "机场接送约 15–30 分钟，另留等车缓冲",
+    "km": "不计入自驾",
+    "stay": "返程",
+    "theme": "city",
+    "stops": [
+      {
+        "time": "09:15–10:15",
+        "name": "退房与机场接送",
+        "en": "Sydney Airport International Terminal 1",
+        "stay": "目标 10:15 前抵达",
+        "intro": "在机场酒店早餐、退房，约 09:30 出发，目标 10:15 前抵达国际 T1。默认出租车／网约车；酒店免费送机是可选项，入住时核对 Trip.Biz 订单权益并预约。",
+        "parking": "已于 11 日还车；酒店位于 Mascot，并非国际 T1 航站楼内。",
+        "tips": "不要因名称带 Airport 就按步行到 T1 安排。酒店接驳若选择使用，须核对班次、国际航站楼和行李空间。",
+        "tag": "固定节点",
+        "url": ""
+      },
+      {
+        "time": "13:25 → 18:40",
+        "name": "悉尼飞新加坡",
+        "en": "Singapore Changi Airport Terminal 1",
+        "stay": "TR041 · Scoot",
+        "intro": "13:25 悉尼 T1 起飞，18:40 新加坡 T1 抵达，均为当地时间。行程单列出托运行李 20 kg。",
+        "parking": "无需停车。",
+        "tips": "舱门／值机截止和行李细则以航空公司通知为准；返程当日复核航班。",
+        "tag": "已确定",
+        "url": ""
+      }
+    ],
+    "legs": [],
+    "food": "早餐 Travelodge（含 2 人）；11:00 前须退房，本计划约 09:30 出发；航班餐食按机票实际包含情况确认。",
+    "fuel": "手机充电、证件、电子登机资料放随身包。",
+    "cut": "上午所有观光均不安排。",
+    "weather": "交通或航班变动以实时信息处理。",
+    "booking": "入住时确认次日出租车；若愿意用酒店接驳，核对是否包含以及可预约的 T1 班次。",
+    "photo": "airport"
+  }
+];
