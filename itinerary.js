@@ -36,11 +36,11 @@ window.ITINERARY = [
         "name": "SIXT Sydney Airport · 取车",
         "en": "SIXT Sydney Airport",
         "stay": "Midsize Sedan · Toyota Corolla Hatch Hybrid 或同级",
-        "intro": "已订自动挡中型轿车，5 座、3 件行李容量；含全险无自付额和无限里程。订单为 Sydney Airport 取还。",
-        "parking": "跟随机场 SIXT 租车标识前往柜台／车辆区；领取后直接驾车前往 Four Points。",
-        "tips": "订单通常在约定时间后最多保留 60 分钟，且取决于营业时间。航班 18:50 抵达后按入境和行李进度前往 SIXT；若预计超过门店保留时限，及时联系 SIXT 说明航班情况。",
+        "intro": "已订自动挡中型轿车，5 座、3 件行李容量；含全险无自付额和无限里程。订单为 Sydney Airport 取还。国际航站楼 T1 的 SIXT 柜台在到达层 A、B 出口之间，车辆停车区约在航站楼外步行 200 米处。",
+        "parking": "抵达 T1 后步行至到达层 A、B 出口之间的 SIXT 柜台；完成合同后按指引步行约 200 米至车辆区，再直接驶往 Four Points。",
+        "tips": "确认单说明：约定取车时间后通常最多保留 60 分钟，且以门店仍营业为前提。若预计 20:00 后才到柜台，及时联系 SIXT 说明航班情况。",
         "tag": "已订租车",
-        "url": ""
+        "url": "https://www.sixt.com.au/car-hire/au/sydney/sydney-airport/"
       },
       {
         "time": "取车后约 45–90 分钟",
@@ -825,10 +825,13 @@ window.ITINERARY = [
         "en": "SIXT Sydney Airport",
         "stay": "最晚 10:30 还车",
         "intro": "酒店退房后按合同油量加满油，前往 SIXT Sydney Airport 归还车辆。订单还车时间为 10:30。完成验车后再前往国际 T1。",
-        "parking": "按 SIXT Sydney Airport 的还车标识驶入；保存加油票和最终合同／收据。",
+        "parking": "导航 10 Arrival Court, Mascot NSW 2020（Rydges Sydney Airport 前）。循 T1 International Arrivals／Car Rental 标志右转进入，停入空的 SIXT 车位；钥匙交还 T1 到达大厅柜台，或投入 SIXT 20 号车位旁的大型钥匙箱。还车区紧邻通往国际出发层的电梯。",
         "tips": "10:30 还车至 13:25 国际航班只有 2 小时 55 分钟，还需从租车区到 T1、办理值机和安检；不要安排早餐后观光，建议向 SIXT 确认能否提前还车或获得机场交接指引。",
         "tag": "固定节点",
-        "url": ""
+        "url": "https://www.sixt.com.au/magazine/news/important-information-for-sydney-airport-pick-up-and-returns/",
+        "parkingKeys": [
+          "sixtreturn"
+        ]
       },
       {
         "time": "13:25 → 18:40",

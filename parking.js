@@ -222,5 +222,13 @@ window.TRAVEL_PARKING = {
     "note": "酒店官网指定的相邻停车场；放行李短停费用先问前台。此处不是租车还车点。",
     "source": "https://travelodge.com.au/book-accommodation/sydney/hotel-sydney-airport/parking/",
     "search": false
+  },
+  "sixtreturn": {
+    "name": "SIXT Sydney Airport · T1 还车区",
+    "en": "SIXT Sydney Airport International Returns",
+    "query": "10 Arrival Court Mascot NSW 2020",
+    "note": "T1 International Arrivals / Car Rental 标志引导至 Rydges 前的 SIXT 车位；还车后可乘旁边电梯上国际出发层。",
+    "source": "https://www.sixt.com.au/magazine/news/important-information-for-sydney-airport-pick-up-and-returns/",
+    "search": false
   }
 };
