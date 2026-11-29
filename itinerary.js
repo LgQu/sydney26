@@ -3,9 +3,9 @@ window.ITINERARY = [
     "date": "12/04",
     "week": "周五",
     "title": "抵达悉尼，先好好休息",
-    "route": "05:30 新加坡送机 → SIN T1 → SYD T1 → Four Points Sydney Central Park",
-    "drive": "接送约 25–60 分钟",
-    "km": "不计入自驾",
+    "route": "05:30 新加坡送机 → SIN T1 → SYD T1 → SIXT Sydney Airport → Four Points Sydney Central Park",
+    "drive": "机场取车后约 25–60 分钟",
+    "km": "约 10 km（机场至酒店）",
     "stay": "Four Points by Sheraton Sydney, Central Park · 已订",
     "theme": "city",
     "stops": [
@@ -26,19 +26,30 @@ window.ITINERARY = [
         "en": "Sydney Airport International Terminal 1",
         "stay": "TR042 · Scoot",
         "intro": "07:55 从新加坡樟宜 T1 出发，18:50 抵达悉尼国际 T1。两端均为当地时间，悉尼快 3 小时。航班时间来自你的行程单。",
-        "parking": "不在抵达夜取车；机场乘出租车／网约车到酒店。",
-        "tips": "预留入境、提取行李和机场出发时间；约 20:30–21:30 入住仅为估计。",
+        "parking": "已订 19:00 于 Sydney Airport SIXT 取车；抵达后不安排出租车。",
+        "tips": "航班 18:50 抵达而订单 19:00 取车，只有 10 分钟；入境、行李或航班延误都可能导致无法准时到店。",
         "tag": "已确定",
         "url": ""
       },
       {
-        "time": "20:30 后",
+        "time": "19:00（订单取车）",
+        "name": "SIXT Sydney Airport · 取车",
+        "en": "SIXT Sydney Airport",
+        "stay": "Midsize Sedan · Toyota Corolla Hatch Hybrid 或同级",
+        "intro": "已订自动挡中型轿车，5 座、3 件行李容量；含全险无自付额和无限里程。订单为 Sydney Airport 取还。",
+        "parking": "跟随机场 SIXT 租车标识前往柜台／车辆区；领取后直接驾车前往 Four Points。",
+        "tips": "订单通常在约定时间后最多保留 60 分钟，且取决于营业时间。19:00 与 18:50 航班抵达衔接过紧，建议尽快联系 SIXT 改晚取车时段或确认航班延误处理。",
+        "tag": "已订租车",
+        "url": ""
+      },
+      {
+        "time": "取车后约 45–90 分钟",
         "name": "Four Points by Sheraton Sydney, Central Park",
         "en": "Four Points by Sheraton Sydney, Central Park",
         "stay": "12/4 → 12/5 · 入住 15:00 起／退房 11:00 前",
         "intro": "已确认住宿。88 Broadway；酒店入口 4 Central Park Avenue。房型：1 King Bed, Guest Room；含 2 人早餐。",
-        "parking": "抵达夜尚未取车；不需要停车套餐。",
-        "tips": "电话 +61-2-82888888。入住时间是最早可办理时间，退房时间是最晚截止；取消与押金条款需查看详细订单。订单保留至 12/5 06:00，但同时有午夜前入住提示；若航班延误导致午夜后到店，提前致电确认。",
+        "parking": "已租车；酒店车库由 4 Central Park Avenue 进入。入住时确认隔夜停车费用与车位。",
+        "tips": "电话 +61-2-82888888。抵达晚且取车衔接紧，若预计午夜后到店，提前致电酒店确认。",
         "tag": "已订住宿",
         "url": "https://www.marriott.com/en-us/hotels/sydcf-four-points-sydney-central-park/overview/"
       }
@@ -48,7 +59,7 @@ window.ITINERARY = [
     "fuel": "买饮用水、早餐、防晒和车载充电线。",
     "cut": "全部夜景活动均可删掉。",
     "weather": "航班晚点则直接入住；通知酒店预计抵达时间。",
-    "booking": "新加坡送机与首晚住宿均已确认；补齐接车位置、核对到机场时间，并确认悉尼落地后的出租车／网约车安排。",
+    "booking": "新加坡送机、首晚住宿及 SIXT 机场取车均已确认；优先联系 SIXT 处理 18:50 落地与 19:00 取车的时间冲突。",
     "photo": "sydney"
   },
   {
@@ -62,14 +73,14 @@ window.ITINERARY = [
     "theme": "mountain",
     "stops": [
       {
-        "time": "08:00–09:00",
-        "name": "取车与检查",
-        "en": "Sydney CBD car rental",
-        "stay": "约 45–60 分钟",
-        "intro": "早餐后在 Four Points 退房（最晚 11:00），按门店营业时间取自动挡租车。目标 09:00 前离店，拍车况、油量并设置导航。",
-        "parking": "租车公司、市区门店地址尚未确定；这里的地图是搜索入口。",
-        "tips": "目标 09:00 前离店。若只能 10:00 取车，将景点顺延并取消 Leura。",
-        "tag": "需预订",
+        "time": "08:00–08:20",
+        "name": "退房、检查车辆、出发",
+        "en": "Four Points Sydney Central Park",
+        "stay": "约 20 分钟",
+        "intro": "已在前一晚于 Sydney Airport 取车。早餐后在 Four Points 退房（最晚 11:00），检查油量、行李和导航后直接驶往蓝山。",
+        "parking": "从 4 Central Park Avenue 驶离酒店车库；结清停车费用。",
+        "tips": "不再安排市区取车。若前夜因航班延误未取到车，立即联系 SIXT，并把当天 Leura 设为首个删减项。",
+        "tag": "出发",
         "url": ""
       },
       {
@@ -148,11 +159,11 @@ window.ITINERARY = [
       "Echo Point → Scenic World：约 10 分钟",
       "Scenic World → Leura（可选）→ Hotel Blue：约 15–30 分钟"
     ],
-    "food": "早餐 Four Points（订单含 2 人）；午餐 Katoomba；晚餐 Hotel Blue 附近。早取车前先确认早餐供应时间。",
+    "food": "早餐 Four Points（订单含 2 人）；午餐 Katoomba；晚餐 Hotel Blue 附近。",
     "fuel": "出发前满油；Katoomba 买次日水和零食。",
     "cut": "Leura 最先删；Scenic World 因天气无法体验时，不强行补长徒步。",
     "weather": "大雾先看预报与现场能见度；保留小镇和酒店休息，户外以官方开放情况为准。",
-    "booking": "Hotel Blue & Cottages 已确认，14:00 起入住；提前落实租车门店及 Scenic World 入场时段。",
+    "booking": "Hotel Blue & Cottages 已确认，14:00 起入住；SIXT 租车已订，提前落实 Scenic World 入场时段。",
     "photo": "blue"
   },
   {
@@ -678,9 +689,9 @@ window.ITINERARY = [
   {
     "date": "12/11",
     "week": "周五",
-    "title": "半天购物，Bondi 海风，傍晚还车",
-    "route": "Sydney Boulevard 退房 → Outlet → 取行李 → Bondi（可删）→ Travelodge 机场酒店 → 还车",
-    "drive": "约 2–3 小时，取决于还车门店",
+    "title": "半天购物，Bondi 海风，入住机场酒店",
+    "route": "Sydney Boulevard 退房 → Outlet → 取行李 → Bondi（可删）→ Travelodge 机场酒店",
+    "drive": "约 2–3 小时",
     "km": "约 55–85 km",
     "stay": "Travelodge Hotel Sydney Airport · 已订",
     "theme": "city",
@@ -692,7 +703,7 @@ window.ITINERARY = [
         "stay": "约 25–45 分钟含停车",
         "intro": "先在 Sydney Boulevard 办理退房，询问前台寄存行李，再开车去 Outlet。酒店不是续住到 12 日。",
         "parking": "退房时结清停车，确认中午回来取行李能否短停；不要默认仍享再入场。",
-        "tips": "若市区门店还车较早，购物仍可保留，优先删减海滩。",
+        "tips": "车辆保留至次日机场还车；购物仍可保留，优先删减海滩。",
         "tag": "购物",
         "url": "",
         "photos": [
@@ -741,7 +752,7 @@ window.ITINERARY = [
         "stay": "约 30–45 分钟",
         "intro": "仅看 Bondi 海滩／Icebergs 附近，原路回停车处。因为需要换酒店和还车，不再延伸到 Tamarama。",
         "parking": "Queen Elizabeth Drive／Park Drive 正规收费停车位；按停车标志的限时和票价办理。",
-        "tips": "若 14:30 仍未抵达，取消海滩，优先机场酒店放行李与还车。",
+        "tips": "若 14:30 仍未抵达，取消海滩，优先机场酒店入住、行李和次晨还车准备。",
         "tag": "必看",
         "url": "https://www.bondipavilion.com.au/visit/plan_your_visit/transport_and_parking",
         "photos": [
@@ -756,27 +767,27 @@ window.ITINERARY = [
         ]
       },
       {
-        "time": "15:00–17:30",
-        "name": "机场酒店放行李、加油、还车",
+        "time": "15:00–17:00",
+        "name": "机场酒店入住、加油、准备次晨还车",
         "en": "Travelodge Hotel Sydney Airport",
-        "stay": "预留 1.5–2 小时",
-        "intro": "先去 Travelodge Hotel Sydney Airport 办理入住／寄存全部行李，再按合同门店地址补油还车。机场门店与市区门店都未确定，不能默认在机场还。",
-        "parking": "目标 17:00–17:30 完成还车；若仍是市区门店，需额外往返 Mascot，建议删 Bondi。",
-        "tips": "只有合同允许且费用合适时才选择机场还车；市区还车后用出租车回机场酒店，不安排公共交通。",
-        "tag": "需确认",
+        "stay": "预留 1–2 小时",
+        "intro": "先去 Travelodge Hotel Sydney Airport 办理入住／寄存全部行李；车辆保留过夜。可在当天傍晚或次晨按合同加满油，12/12 10:30 前回 SIXT Sydney Airport 还车。",
+        "parking": "酒店旁为 Space Shuttle Parking；是否需要为租车过夜购买停车及费用，以酒店／停车场现场为准。这里不是 SIXT 还车点。",
+        "tips": "购物袋与全部行李收入酒店，勿留车内。确认 SIXT 还车入口、营业时间和从还车点到国际 T1 的步行／接驳时间。",
+        "tag": "已订租车",
         "url": "",
         "parkingKeys": [
           "airporthotel"
         ]
       },
       {
-        "time": "18:00 后",
+        "time": "17:00 后",
         "name": "Travelodge Hotel Sydney Airport",
         "en": "Travelodge Hotel Sydney Airport",
         "stay": "12/11 → 12/12 · 入住 15:00 起／退房 11:00 前",
         "intro": "已确认住宿。289 King Street, Mascot NSW 2020。房型：Guest Room · 床型视供应；含 2 人早餐。",
-        "parking": "官网停车 A$30／24 小时。11 日傍晚还车后不必买整晚停车；12 日默认出租车，酒店接驳为可选且须核对订单权益。",
-        "tips": "电话 +61-2-83136000。入住时间是最早可办理时间，退房时间是最晚截止；取消与押金条款需查看详细订单。",
+        "parking": "租车保留到 12/12 10:30 还车；酒店／相邻停车场费用需另行确认，不能按“11 日已还车”处理。",
+        "tips": "电话 +61-2-83136000。到店后优先确认过夜停车和次晨至 SIXT／T1 的衔接。",
         "tag": "已订住宿",
         "url": "https://travelodge.com.au/book-accommodation/sydney/hotel-sydney-airport/parking/",
         "parkingKeys": [
@@ -789,33 +800,33 @@ window.ITINERARY = [
       "Outlet → 原酒店取行李：约 25–45 分钟",
       "酒店 → Bondi：约 20–35 分钟",
       "Bondi → Travelodge Mascot：约 25–45 分钟",
-      "机场酒店 → 还车点：由合同决定；市区还车需再预留 30–60 分钟"
+      "机场酒店 → SIXT Sydney Airport：次日约 10–20 分钟，另留加油、验车和前往 T1 时间"
     ],
     "food": "早餐 Boulevard（含 2 人）；午餐 Outlet／途中简餐；晚餐 Mascot 或机场酒店。",
-    "fuel": "按合同油量还车，保存油票；核对过路费结算方式及后续管理费。",
-    "cut": "优先删 Bondi，保留半天购物、换酒店和按时还车；若门店 17:00 关闭或位于市区，尽早离开购物中心。",
+    "fuel": "可当天傍晚补油，或 12 日早晨按合同油量加满；保存油票，核对过路费结算方式及后续管理费。",
+    "cut": "优先删 Bondi，保留半天购物、换酒店和次晨机场还车准备。",
     "weather": "雨天改全天购物；不勉强去海边。",
-    "booking": "Boulevard 11:00 前退房；Travelodge 15:00 起入住。确认租车门店与截止时间，并安排次日国际 T1 接送。",
+    "booking": "Boulevard 11:00 前退房；Travelodge 15:00 起入住；SIXT 已订于 12/12 10:30 在 Sydney Airport 还车。确认酒店过夜停车与次晨国际 T1 衔接。",
     "photo": "bondi"
   },
   {
     "date": "12/12",
     "week": "周六",
     "title": "回程：留足国际航班时间",
-    "route": "Travelodge Hotel Sydney Airport → SYD 国际 T1 → SIN T1",
-    "drive": "机场接送约 15–30 分钟，另留等车缓冲",
-    "km": "不计入自驾",
+    "route": "Travelodge Hotel Sydney Airport → 加油 → SIXT Sydney Airport 还车 → SYD 国际 T1 → SIN T1",
+    "drive": "约 20–40 分钟，另留还车与步行缓冲",
+    "km": "约 5–15 km",
     "stay": "返程",
     "theme": "city",
     "stops": [
       {
-        "time": "09:15–10:15",
-        "name": "退房与机场接送",
-        "en": "Sydney Airport International Terminal 1",
-        "stay": "目标 10:15 前抵达",
-        "intro": "在机场酒店早餐、退房，约 09:30 出发，目标 10:15 前抵达国际 T1。默认出租车／网约车；酒店免费送机是可选项，入住时核对 Trip.Biz 订单权益并预约。",
-        "parking": "已于 11 日还车；酒店位于 Mascot，并非国际 T1 航站楼内。",
-        "tips": "不要因名称带 Airport 就按步行到 T1 安排。酒店接驳若选择使用，须核对班次、国际航站楼和行李空间。",
+        "time": "08:45–10:30",
+        "name": "退房、加油、SIXT 还车",
+        "en": "SIXT Sydney Airport",
+        "stay": "最晚 10:30 还车",
+        "intro": "酒店退房后按合同油量加满油，前往 SIXT Sydney Airport 归还车辆。订单还车时间为 10:30。完成验车后再前往国际 T1。",
+        "parking": "按 SIXT Sydney Airport 的还车标识驶入；保存加油票和最终合同／收据。",
+        "tips": "10:30 还车至 13:25 国际航班只有 2 小时 55 分钟，还需从租车区到 T1、办理值机和安检；不要安排早餐后观光，建议向 SIXT 确认能否提前还车或获得机场交接指引。",
         "tag": "固定节点",
         "url": ""
       },
@@ -832,11 +843,11 @@ window.ITINERARY = [
       }
     ],
     "legs": [],
-    "food": "早餐 Travelodge（含 2 人）；11:00 前须退房，本计划约 09:30 出发；航班餐食按机票实际包含情况确认。",
-    "fuel": "手机充电、证件、电子登机资料放随身包。",
+    "food": "早餐可提前简单解决；11:00 前须退房。完成还车后直接前往航站楼，餐食以机场为主。",
+    "fuel": "还车前加满油；手机充电、证件、电子登机资料放随身包。",
     "cut": "上午所有观光均不安排。",
     "weather": "交通或航班变动以实时信息处理。",
-    "booking": "入住时确认次日出租车；若愿意用酒店接驳，核对是否包含以及可预约的 T1 班次。",
+    "booking": "SIXT Sydney Airport 已订 10:30 还车；与 13:25 国际航班衔接偏紧，入住时确认酒店至 SIXT 的路线，并在出发前向 SIXT／Scoot 核实流程。",
     "photo": "airport"
   }
 ];
