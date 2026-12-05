@@ -169,49 +169,55 @@ window.ITINERARY = [
   {
     "date": "12/06",
     "week": "周日",
-    "title": "从蓝山到首都，湖畔慢下来",
-    "route": "Hotel Blue & Cottages → Goulburn → Hotel Kurrajong Canberra → 湖畔／Mount Ainslie",
+    "title": "穿越高地，去 Taralga 看动物",
+    "route": "Hotel Blue & Cottages → Taralga Wildlife Park → Hotel Kurrajong Canberra → Mount Ainslie",
     "drive": "约 4–5 小时",
-    "km": "约 350–390 km",
+    "km": "约 315–350 km",
     "stay": "Hotel Kurrajong Canberra · 已订",
     "theme": "capital",
     "stops": [
       {
-        "time": "08:30–13:30",
-        "name": "前往堪培拉，途中休息",
-        "en": "Goulburn NSW",
-        "stay": "路上含两次休息与午餐",
-        "intro": "在 Hotel Blue 早餐后退房，08:30 出发，经主干道连接 Hume Highway，再转 Federal Highway。Goulburn 附近午餐。",
-        "parking": "在正规服务区或镇内车位休息；不要在高速路肩停车。",
-        "tips": "这是驾驶最长的一天。导航优先正常铺装干道，避免为了省几分钟走偏僻捷径。",
+        "time": "08:00–11:00",
+        "name": "从蓝山驶向 Taralga",
+        "en": "Katoomba to Taralga",
+        "stay": "约 2.5–3 小时，含短暂休息",
+        "intro": "Hotel Blue 早餐后退房，08:00 出发。走铺装主路穿越 Southern Tablelands；山区与乡村路段以实时导航为准，不为赶时间走小路。",
+        "parking": "沿途仅在正规服务区或城镇合法车位休息；不要在高速路肩停车。",
+        "tips": "尽量在午后前抵达动物园。出发前核对 NSW Live Traffic；乡村路段避免在黄昏后长时间驾驶。",
         "tag": "转场",
         "url": "",
+        "parkingKeys": []
+      },
+      {
+        "time": "11:00–13:00",
+        "name": "塔拉尔加野生动物园",
+        "en": "Taralga Wildlife Park",
+        "stay": "约 2 小时",
+        "intro": "近距离看袋鼠、沙袋鼠、袋熊、野犬、鸟类及农场动物；周日通常 10:00–16:00 开放。园区在 Taralga 镇外的 Bannaby Road。",
+        "parking": "园内停车场；从 Bannaby Road 按现场标志进入。",
+        "tips": "入园前确认当天开放、票价与动物互动安排。把此站控制在两小时内，下午才能在天黑前进入 Canberra。",
+        "tag": "今日重点",
+        "url": "https://www.visitupperlachlan.com.au/see-do/local-attractions/zoos-sanctuaries-aquariums-and-wildlife-parks/taralga-wildlife-park/",
         "parkingKeys": [
-          "goulburn"
+          "taralga"
         ]
       },
       {
-        "time": "14:30–15:45",
-        "name": "伯利格里芬湖",
-        "en": "Lake Burley Griffin Commonwealth Place",
-        "stay": "约 1 小时",
-        "intro": "若 14:00 前抵达 Kurrajong，先询问寄存行李，不能默认可提前入住。随后到湖畔短走。",
-        "parking": "选择 Commonwealth Place 附近停车，按工作日／周末标识缴费。",
-        "tips": "如果抵达已晚，湖畔与观景台二选一。",
-        "tag": "必看",
-        "url": "https://visitcanberra.com.au/",
-        "photos": [
-          "lake",
-          "lake2",
-          "lake3"
-        ],
+        "time": "13:00–16:15",
+        "name": "午餐后前往堪培拉并入住",
+        "en": "Taralga to Hotel Kurrajong Canberra",
+        "stay": "午餐＋约 1.5–2 小时驾驶",
+        "intro": "在 Taralga 简单午餐后前往 Canberra。抵达后直接到 Hotel Kurrajong 办理入住或寄存行李。",
+        "parking": "酒店停车位有限，按前台指示停放；不要把动物园停留拖延到下午太晚。",
+        "tips": "若导航显示抵达晚于 16:30，取消 Mount Ainslie，直接入住休息。",
+        "tag": "转场",
+        "url": "",
         "parkingKeys": [
-          "lake"
-        ],
-        "photoNote": "照片展示 Lake Burley Griffin 湖区不同位置；实际按 Commonwealth Place 附近短线步行，不必逐一前往照片取景点。"
+          "kurrajong"
+        ]
       },
       {
-        "time": "16:00–16:45",
+        "time": "17:00–17:45",
         "name": "安斯利山观景台",
         "en": "Mount Ainslie Lookout",
         "stay": "约 30–45 分钟",
@@ -244,16 +250,16 @@ window.ITINERARY = [
       }
     ],
     "legs": [
-      "Katoomba → Goulburn：约 2.75–3.25 小时",
-      "Goulburn → Canberra：约 1 小时",
-      "Kurrajong／湖畔／Mount Ainslie：约 25–40 分钟"
+      "Katoomba → Taralga：约 2.5–3 小时（以当天导航为准）",
+      "Taralga Wildlife Park → Hotel Kurrajong：约 1.5–2 小时",
+      "Kurrajong → Mount Ainslie → Kurrajong：约 25–40 分钟"
     ],
-    "food": "早餐 Hotel Blue（含 2 人）；Goulburn 午餐；晚餐 Barton／Kingston 或 Kurrajong。",
-    "fuel": "Goulburn 或 Canberra 补油；不要靠山路小油站作为唯一补给。",
-    "cut": "若当天导航累计接近 5 小时，删除 Mount Ainslie，直接入住。",
-    "weather": "雨天用 National Museum of Australia 替换湖畔（须核对当天开放），不要额外叠加景点。",
-    "booking": "Hotel Blue 最晚 10:00 退房，建议 08:30 出发；Kurrajong 14:00 起入住，酒店已确认。",
-    "photo": "lake"
+    "food": "早餐 Hotel Blue（含 2 人）；Taralga 午餐；晚餐 Barton／Kingston 或 Kurrajong。",
+    "fuel": "离开 Katoomba 前确认油量；Taralga 或 Canberra 补油，不要把乡村小油站作为唯一补给。",
+    "cut": "若当天导航累计接近 5 小时，取消 Mount Ainslie，直接入住。",
+    "weather": "雨天仍可游动物园，但带防水外套；若园区临时关闭，改走 Goulburn 直达 Canberra，不额外叠加景点。",
+    "booking": "Hotel Blue 最晚 10:00 退房，建议 08:00 出发；Taralga Wildlife Park 的开放和互动项目出发前确认；Kurrajong 14:00 起入住，酒店已确认。",
+    "photo": "ainslie"
   },
   {
     "date": "12/07",

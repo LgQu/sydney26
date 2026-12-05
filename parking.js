@@ -39,6 +39,14 @@ window.TRAVEL_PARKING = {
     "source": "",
     "search": true
   },
+  "taralga": {
+    "name": "塔拉尔加野生动物园停车场",
+    "en": "Taralga Wildlife Park Car Park",
+    "query": "Taralga Wildlife Park 257 Bannaby Road Taralga NSW 2580",
+    "note": "园内停车；从 Bannaby Road 按现场标志进入。开放与入园安排请在出发前再次确认。",
+    "source": "https://www.visitupperlachlan.com.au/see-do/local-attractions/zoos-sanctuaries-aquariums-and-wildlife-parks/taralga-wildlife-park/",
+    "search": false
+  },
   "lake": {
     "name": "湖畔停车 · Questacon 西侧",
     "en": "Questacon / Parkes Place West Car Park",
