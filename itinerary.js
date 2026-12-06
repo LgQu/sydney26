@@ -264,54 +264,89 @@ window.ITINERARY = [
   {
     "date": "12/07",
     "week": "周一",
-    "title": "国会大厦，再驶向白沙海湾",
-    "route": "Hotel Kurrajong Canberra → Bungendore → Tarago → Nerriga → Nowra",
+    "title": "纪念、历史与艺术，再驶向海湾",
+    "route": "Hotel Kurrajong Canberra → Australian War Memorial → National Museum → National Gallery（可选）→ Nowra",
     "drive": "约 2.75–3.5 小时",
     "km": "约 200–240 km",
     "stay": "Nightcap at Archer Hotel · 已订",
     "theme": "capital",
     "stops": [
       {
-        "time": "09:00–11:00",
-        "name": "澳大利亚国会大厦",
-        "en": "Australian Parliament House Canberra",
-        "stay": "约 1.5–2 小时",
-        "intro": "酒店早餐后先办理退房（最晚 11:00），再去国会参观；不要参观结束后又赶回退房。导览以预约时段为准。",
-        "parking": "导航 Parliament House 地下游客停车区，核对当日收费和入口。",
-        "tips": "预留安检时间，随身包尽量轻便。参观安排可能因议会活动调整。",
-        "tag": "建议预约",
-        "url": "https://www.aph.gov.au/Visit_Parliament",
-        "photos": [
-          "parliament",
-          "parliament2",
-          "parliament3"
-        ],
-        "parkingKeys": [
-          "parliament"
-        ]
-      },
-      {
-        "time": "11:00–12:00",
-        "name": "午餐与出发准备",
-        "en": "Bungendore NSW",
-        "stay": "午餐／补给约 45 分钟",
-        "intro": "可在堪培拉吃完再走，或到 Bungendore 简单午餐。午前完成加油。",
-        "parking": "镇内正规车位。",
-        "tips": "不安排长时间餐厅午餐，12:00 左右进入转场。",
-        "tag": "补给",
+        "time": "09:15–10:00",
+        "name": "退房、装车与前往纪念馆",
+        "en": "Hotel Kurrajong to Australian War Memorial",
+        "stay": "约 45 分钟",
+        "intro": "酒店早餐后完成退房（最晚 11:00）、装车并直接开往 Australian War Memorial；不再安排 Parliament House。",
+        "parking": "酒店按前台指示离场；纪念馆使用 P1 或 P2 访客停车区。",
+        "tips": "把行李放入后备箱，减少参观时反复回酒店的时间。",
+        "tag": "准备",
         "url": "",
         "parkingKeys": [
-          "bungendore"
+          "awm"
         ]
       },
       {
-        "time": "12:00–15:30",
+        "time": "10:00–12:30",
+        "name": "澳大利亚战争纪念馆",
+        "en": "Australian War Memorial",
+        "stay": "约 2.5 小时",
+        "intro": "从主要展厅、Hall of Memory 和纪念区开始。日常展馆 10:00 开放，16:00 起会陆续闭馆；不为参加 16:30 Last Post Ceremony 留到傍晚，以减少去 Nowra 的夜间驾驶。",
+        "parking": "使用 P1（Fairbairn Avenue）或 P2（Treloar Crescent）访客停车区。",
+        "tips": "若内容特别吸引你，可延长停留，但相应删除 National Gallery。",
+        "tag": "今日重点",
+        "url": "https://www.awm.gov.au/visit",
+        "parkingKeys": [
+          "awm"
+        ]
+      },
+      {
+        "time": "12:30–13:15",
+        "name": "午餐",
+        "en": "Canberra lunch",
+        "stay": "约 45 分钟",
+        "intro": "在纪念馆附近或前往 National Museum 路上简餐；不安排长时间正餐。",
+        "parking": "保留纪念馆车位或在下一站停车后步行用餐；以停车限制标志为准。",
+        "tips": "13:30 前到 National Museum，确保有完整的参观时间。",
+        "tag": "补给",
+        "url": "",
+        "parkingKeys": []
+      },
+      {
+        "time": "13:30–15:15",
+        "name": "澳大利亚国家博物馆",
+        "en": "National Museum of Australia",
+        "stay": "约 1 小时 45 分钟",
+        "intro": "重点看澳洲社会史、原住民文化和国家叙事展览；不必试图看完所有展厅。",
+        "parking": "导航至 Lawson Crescent 的博物馆停车区，按现场收费和限时规定停放。",
+        "tips": "若 War Memorial 超时，到此压缩为 60 分钟，仍以 15:30 左右离开 Canberra 为目标。",
+        "tag": "推荐",
+        "url": "https://www.nma.gov.au/visit",
+        "parkingKeys": [
+          "nma"
+        ]
+      },
+      {
+        "time": "15:30–16:30（可选）",
+        "name": "澳大利亚国家美术馆",
+        "en": "National Gallery of Australia",
+        "stay": "最多 45–60 分钟",
+        "intro": "仅在 15:30 前离开 National Museum 时加入；选一两个展厅快速参观，不把它变成第三个完整博物馆日。",
+        "parking": "导航至 Parkes Place 的美术馆访客停车区，按现场收费和限时规定停放。",
+        "tips": "若在 15:30 后才离开 National Museum，跳过本项，直接去 Nowra。最晚 16:30 出发。",
+        "tag": "看时间",
+        "url": "https://nga.gov.au/visit/",
+        "parkingKeys": [
+          "nga"
+        ]
+      },
+      {
+        "time": "15:30／最晚 16:30 出发 · 傍晚抵达",
         "name": "前往 Nowra 酒店",
         "en": "Nightcap at Archer Hotel Nowra",
-        "stay": "约 2.5–3 小时驾驶＋休息",
-        "intro": "经 Bungendore、Tarago、Nerriga 方向前往 Nowra。先到酒店入住，不需要继续赶到 Huskisson。",
-        "parking": "在有设施的镇区休息，停车后再查看导航。",
-        "tips": "路线是规划建议，不是实时路况。不要接受未铺装捷径；遇封路按 Live Traffic 绕行，必要时缩减下午。",
+        "stay": "约 2.75–3.5 小时驾驶＋途中休息",
+        "intro": "经 Bungendore、Tarago、Nerriga 方向前往 Nowra。跳过美术馆时可更早抵达；路线以实时导航和道路公告为准。",
+        "parking": "在有设施的镇区休息，停车后再查看导航。到店后使用酒店停车位。",
+        "tips": "不要接受未铺装捷径；遇封路按 Live Traffic 绕行。若离开 Canberra 已晚于 16:30，减少非必要停靠。",
         "tag": "转场",
         "url": "",
         "parkingKeys": [
@@ -319,21 +354,7 @@ window.ITINERARY = [
         ]
       },
       {
-        "time": "16:00 后",
-        "name": "Nowra 休息与补给",
-        "en": "Nowra NSW",
-        "stay": "约 1 小时",
-        "intro": "入住后到附近超市购买次日野餐、水和早餐。今天不额外往返 Huskisson，海湾留给 8 日。",
-        "parking": "酒店停车后按距离步行或短程开车补给。",
-        "tips": "保留体力；若国会参观延长，只需按酒店规定办理入住。",
-        "tag": "轻松",
-        "url": "",
-        "parkingKeys": [
-          "nowra"
-        ]
-      },
-      {
-        "time": "晚上",
+        "time": "傍晚",
         "name": "Nightcap at Archer Hotel",
         "en": "Nightcap at Archer Hotel",
         "stay": "12/7 → 12/9 · 入住 14:00 起／退房 10:00 前",
@@ -348,16 +369,17 @@ window.ITINERARY = [
       }
     ],
     "legs": [
-      "Kurrajong → Parliament House：约 5–10 分钟",
-      "Canberra → Nowra：约 2.5–3 小时",
+      "Kurrajong → Australian War Memorial：约 10–15 分钟",
+      "War Memorial → National Museum：约 10–15 分钟",
+      "Canberra → Nowra：约 2.75–3.5 小时",
       "Nowra 酒店与超市：约 10–20 分钟"
     ],
-    "food": "早餐 Kurrajong（含 2 人）；午餐堪培拉／Bungendore；晚餐 Nowra 或酒店。",
+    "food": "早餐 Kurrajong（含 2 人）；午餐堪培拉；晚餐 Nowra 或酒店。",
     "fuel": "堪培拉补油；到 Nowra 买次日野餐和水。",
-    "cut": "取消当天额外的 Huskisson 往返，保留入住和休息。",
+    "cut": "National Gallery 最先删；不为凑满景点而推迟离开 Canberra。",
     "weather": "大雨或道路封闭时先确认替代路线，再决定出发；不坚持穿越受影响路段。",
-    "booking": "酒店已确认：Kurrajong 11:00 前退房，Archer 14:00 起入住；核对国会导览与 Booderee 入园证。",
-    "photo": "parliament"
+    "booking": "酒店已确认：Kurrajong 11:00 前退房，Archer 14:00 起入住；War Memorial 免票，出发前核对当日开放和道路情况。",
+    "photo": "ainslie"
   },
   {
     "date": "12/08",
