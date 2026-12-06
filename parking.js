@@ -39,6 +39,30 @@ window.TRAVEL_PARKING = {
     "source": "",
     "search": true
   },
+  "awm": {
+    "name": "战争纪念馆访客停车场",
+    "en": "Australian War Memorial Visitor Parking",
+    "query": "Australian War Memorial P1 Fairbairn Avenue Campbell ACT",
+    "note": "P1 位于 Fairbairn Avenue，P2 位于 Treloar Crescent；按现场标志选择可用访客车位。",
+    "source": "https://www.awm.gov.au/visit",
+    "search": false
+  },
+  "nma": {
+    "name": "国家博物馆停车场",
+    "en": "National Museum of Australia Car Park",
+    "query": "National Museum of Australia car park Lawson Crescent Acton ACT",
+    "note": "导航至 Lawson Crescent 博物馆停车区；以现场收费、限时和入口指示为准。",
+    "source": "https://www.nma.gov.au/visit",
+    "search": false
+  },
+  "nga": {
+    "name": "国家美术馆访客停车场",
+    "en": "National Gallery of Australia Visitor Parking",
+    "query": "National Gallery of Australia car park Parkes Place Parkes ACT",
+    "note": "导航至 Parkes Place 一带的美术馆访客停车区；以现场收费、限时和入口指示为准。",
+    "source": "https://nga.gov.au/visit/",
+    "search": false
+  },
   "taralga": {
     "name": "塔拉尔加野生动物园停车场",
     "en": "Taralga Wildlife Park Car Park",
